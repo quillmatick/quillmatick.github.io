@@ -107,12 +107,6 @@
   font-size: 1.4rem;
 }
 
-.product-card h3 a {
-  margin: 0;
-  color: inherit;
-  font-size: inherit;
-}
-
 .product-card p:not(.product-type) {
   margin: 0;
   color: var(--ink2);
@@ -120,13 +114,7 @@
   line-height: 1.65;
 }
 
-.product-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.1rem;
-}
-
-.product-links a {
+.product-card a {
   display: inline-block;
   margin-top: 1rem;
   color: var(--accent);
@@ -134,8 +122,6 @@
   font-weight: 500;
 }
 
-.product-links a + a { color: var(--ink3); }
-.product-links a + a:hover { color: var(--accent); }
 .portfolio-footer {
   display: flex;
   justify-content: space-between;
