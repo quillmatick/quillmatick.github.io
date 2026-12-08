@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self'; script-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'" />
   <title>Sift | Quillmatick — Android Privacy Auditor</title>
-  <meta name="description" content="Sift is an offline Android app permission auditor that explains what installed apps can access." />
+  <meta name="description" content="Sift is an offline Android privacy auditor that explains app permissions, scores exposure, and helps you review access." />
   <link rel="canonical" href="https://quillmatick.github.io/portfolio/sift/" />
   <link rel="icon" type="image/png" href="/assets/img/favicon.png" />
   <link rel="stylesheet" href="/tech/style.css" />
@@ -21,12 +21,26 @@
     <section class="product-hero" aria-labelledby="product-title">
       <p class="product-eyebrow">Privacy · Android</p>
       <h1 id="product-title">Sift</h1>
-      <p class="product-tagline">A clear, offline-first view of what apps on your phone can access.</p>
-      <div class="product-actions"><a href="/portfolio/">All products</a></div>
+      <p class="product-tagline">A private, on-device view of app permissions, privacy exposure, and the controls available on your Android device.</p>
+      <div class="product-actions"><a href="/portfolio/">All products</a><a href="https://github.com/quillmatick/sift" target="_blank" rel="noopener noreferrer">Product information &amp; release</a></div>
     </section>
     <div class="product-content">
-      <section><p class="product-section-label">Overview</p><h2>Make app permissions easier to understand.</h2><p>Sift audits Android apps and explains the permissions they request, helping people review which apps can reach sensitive device capabilities.</p><p>The privacy auditor works offline, so reviewing installed apps does not require sending an app inventory to a remote service.</p></section>
-      <section class="product-highlights"><h2>Product highlights</h2><ul><li>Offline Android app permission auditing</li><li>Readable explanations of app access</li><li>Privacy-focused, on-device review</li></ul></section>
+      <section><p class="product-section-label">Overview</p><h2>See what installed apps can access, in language you can act on.</h2><p>Sift scans the permissions declared by installed Android apps and explains what those permissions mean. It groups access to sensitive capabilities such as location, camera, microphone, and contacts, then gives each app a privacy exposure score with the reasons behind it.</p><p>It can also review app activity and known tracker signatures. Sift performs this analysis on the phone and does not send an inventory of installed apps to a server.</p></section>
+      <section class="product-highlights"><h2>At a glance</h2><ul><li>Plain-language explanations of app permissions</li><li>Per-app privacy score with visible reasons</li><li>Activity alerts and review history</li><li>Tracker-signature checks</li><li>CSV and PDF reports</li><li>On-device operation without Internet permission</li></ul></section>
+    </div>
+    <section class="product-feature-section" aria-labelledby="sift-features-title">
+      <p class="product-section-label">Review and manage</p>
+      <h2 id="sift-features-title">Start with a snapshot; add monitoring only if you need it.</h2>
+      <div class="product-feature-grid">
+        <article class="product-feature-card"><h3>Understand each app</h3><p>See permission names translated into their practical meaning, a risk score with its contributing factors, and which permissions deserve a closer look. Tracker checks compare installed app contents with bundled signatures; they do not execute the apps.</p></article>
+        <article class="product-feature-card"><h3>Choose a monitoring level</h3><p>Standard mode uses information Android makes available and labels inferred activity as inferred. Optional Enhanced monitoring can use Shizuku to access additional live app-operation signals and controls, subject to your Android version and setup.</p></article>
+        <article class="product-feature-card"><h3>Take reversible action</h3><p>Open the relevant Android settings screen to change access, then rescan to confirm. With supported Enhanced controls, permissions can be changed in batches and undone. Export or clear your local activity history from the app.</p></article>
+      </div>
+      <p class="product-notice">Android limits what one app can observe or change about other apps. Sift reports which capabilities are available in your setup and does not claim that inferred activity is a confirmed sensor event. Enhanced monitoring is optional and requires separate setup.</p>
+    </section>
+    <div class="product-detail-grid">
+      <section class="product-detail-card"><p class="product-section-label">Privacy</p><h2>Auditing stays on your phone</h2><p>Sift has no Internet permission, account, server, ads, analytics, or crash-reporting service. Audit history and settings remain in app-private storage unless you explicitly export a file.</p></section>
+      <section class="product-detail-card"><p class="product-section-label">Compatibility</p><h2>Designed around Android’s boundaries</h2><p>Available data depends on the Android release and the access you grant. Sift presents those limits instead of implying it can see private messages, photos, files, or audio from other apps.</p></section>
     </div>
   </main>
   <footer class="product-footer"><p>Sift · A Quillmatick product by Amrender Singh</p><a href="/portfolio/">All products</a></footer>

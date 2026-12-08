@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self'; script-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'" />
   <title>Kavach | Quillmatick — Security Posture &amp; Threat Intelligence</title>
-  <meta name="description" content="Kavach combines internal security findings with public threat-intelligence signals in one posture dashboard." />
+  <meta name="description" content="Kavach is a security posture workspace that organizes imported findings, assets, compliance evidence, and public threat signals." />
   <link rel="canonical" href="https://quillmatick.github.io/portfolio/kavach/" />
   <link rel="icon" type="image/png" href="/assets/img/favicon.png" />
   <link rel="stylesheet" href="/tech/style.css" />
@@ -21,13 +21,23 @@
     <section class="product-hero" aria-labelledby="product-title">
       <p class="product-eyebrow">Security posture · Threat intelligence</p>
       <h1 id="product-title">Kavach</h1>
-      <p class="product-tagline">A unified dashboard for security posture, internal findings, and external threat signals.</p>
+      <p class="product-tagline">A security posture workspace that brings imported findings and public threat context into one review experience.</p>
       <div class="product-actions"><a href="/portfolio/">All products</a></div>
     </section>
     <div class="product-content">
-      <section><p class="product-section-label">Overview</p><h2>Bring posture and intelligence into one view.</h2><p>Kavach combines security findings from internal tools with public intelligence sources such as CISA KEV, EPSS, NVD, OSV, ransomware trackers, and certificate transparency.</p><p>It organizes findings, assets, compliance evidence, and threat signals into a dashboard. External data sources enrich the view; Kavach is not itself a built-in cloud or endpoint scanner.</p><aside class="product-notice"><strong>Development status:</strong> Kavach is not production-ready. Deployment, identity, ingress, security-review, and operational work remains before production use.</aside></section>
-      <section class="product-highlights"><h2>Product highlights</h2><ul><li>Security posture and findings dashboard</li><li>Public threat-intelligence feeds</li><li>Compliance evidence and risk workflows</li><li>FastAPI backend and React interface</li></ul></section>
+      <section><p class="product-section-label">Overview</p><h2>Connect findings to the wider security picture.</h2><p>Kavach is designed to organize imported security findings, asset information, compliance evidence, and public threat-intelligence signals in one dashboard. Public sources such as vulnerability catalogs, known-exploited vulnerability lists, risk scores, and exposure signals can add context to the items a team already tracks.</p><p>The workspace is intended to help teams move from disconnected records to a shared view of posture, prioritization, and follow-up. Kavach does not perform its own cloud or endpoint scans; the findings and inventory data must come from configured sources.</p></section>
+      <section class="product-highlights"><h2>At a glance</h2><ul><li>Central view of imported findings and assets</li><li>Public vulnerability and exposure context</li><li>Compliance evidence and control tracking</li><li>Risk triage, exceptions, and follow-up workflows</li><li>Dashboards and report exports</li><li>Source status and ingestion history</li></ul></section>
     </div>
+    <section class="product-feature-section" aria-labelledby="kavach-features-title">
+      <p class="product-section-label">Security program workspace</p>
+      <h2 id="kavach-features-title">Organize signals into work people can review.</h2>
+      <div class="product-feature-grid">
+        <article class="product-feature-card"><h3>Understand what is in scope</h3><p>Use asset and software inventory views to keep track of the systems and components represented in the findings your team imports.</p></article>
+        <article class="product-feature-card"><h3>Add external context</h3><p>Public vulnerability and threat feeds can help relate existing findings to broader signals. Kavach enriches supplied data; it is not a scanner or a source of independently verified asset inventory.</p></article>
+        <article class="product-feature-card"><h3>Move follow-up forward</h3><p>Use triage, exceptions, evidence, dashboards, and reports to organize review and communicate the status of security work across a team.</p></article>
+      </div>
+      <p class="product-notice"><strong>Development status:</strong> Kavach is a development-stage product and is not production-ready. Identity, deployment, security review, integrations, and operational controls require completion and validation before production use.</p>
+    </section>
   </main>
   <footer class="product-footer"><p>Kavach · A Quillmatick product by Amrender Singh</p><a href="/portfolio/">All products</a></footer>
 </body>

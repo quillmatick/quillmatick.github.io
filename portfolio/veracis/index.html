@@ -26,9 +26,9 @@
     </section>
     <div class="product-content">
       <section>
-        <p class="product-section-label">Overview</p>
-        <h2>Move from alerts to reviewable evidence.</h2>
-        <p>Veracis (EIS-CloudShield) brings Prowler, ScoutSuite, and supported imported findings into a full-cycle assessment. AI-assisted triage proposes checks, while allowlisted read-only validation gathers cloud evidence. Each finding is classified as confirmed, refuted, or needing human review, with the evidence retained for an analyst to inspect.</p>
+          <p class="product-section-label">Overview</p>
+          <h2>Move from alerts to reviewable evidence.</h2>
+          <p>Veracis brings Prowler, ScoutSuite, and supported imported findings into a full-cycle cloud assessment. AI-assisted triage proposes checks, while allowlisted read-only validation gathers configuration evidence. Each finding is classified as confirmed, refuted, or needing human review, with supporting evidence retained for an analyst to inspect.</p>
         <p>It supports AWS and selected Azure resource types. If the evidence is incomplete or a resource is outside the supported validation scope, Veracis keeps the finding in human review instead of presenting it as verified.</p>
       </section>
       <aside class="product-highlights">
@@ -38,10 +38,30 @@
           <li>Interactive IAM Graph for identity relationships</li>
           <li>Review queue with severity and priority context</li>
           <li>HTML, CSV, and JSON assessment reports</li>
-          <li>Azure OpenAI, OpenRouter, and NVIDIA provider choices</li>
+          <li>Configurable AI providers for triage support</li>
         </ul>
       </aside>
     </div>
+
+    <section class="product-feature-section" aria-labelledby="assessment-flow-title">
+      <p class="product-section-label">Assessment workflow</p>
+      <h2 id="assessment-flow-title">Follow each finding from intake to an evidence-based decision.</h2>
+      <p class="product-section-intro">Veracis is designed to add verification and review context to cloud security findings—not simply display another scanner output.</p>
+      <div class="product-feature-grid">
+        <article class="product-feature-card">
+          <h3>Bring findings into one review</h3>
+          <p>Start from supported scanner results or imported findings, then track assessment progress, history, and review status in one place.</p>
+        </article>
+        <article class="product-feature-card">
+          <h3>Validate within defined limits</h3>
+          <p>AI-assisted triage suggests checks. Read-only validation uses supported allowlisted cloud queries and retains the returned evidence so reviewers can understand how a result was reached.</p>
+        </article>
+        <article class="product-feature-card">
+          <h3>Keep uncertain cases visible</h3>
+          <p>Findings that lack sufficient evidence remain in human review instead of being presented as confirmed. Review queues and priority context help analysts decide what to investigate next.</p>
+        </article>
+      </div>
+    </section>
 
     <section class="product-feature-section" aria-labelledby="iam-graph-title">
       <p class="product-section-label">New capabilities</p>
@@ -73,9 +93,10 @@
       <section class="product-detail-card">
         <p class="product-section-label">Reports and safeguards</p>
         <h2>Make the reasoning inspectable.</h2>
-        <p>Reports preserve observations, recommendations, validation commands, and returned evidence. Sensitive identifiers and secret-bearing fields are redacted by default. Read-only allowlists constrain validation, and uncertain results stay visible for human review.</p>
+        <p>Reports preserve observations, recommendations, validation context, and supporting evidence. Sensitive identifiers and secret-bearing fields are redacted by default. Read-only allowlists constrain validation, and uncertain results stay visible for human review.</p>
       </section>
     </div>
+    <p class="product-notice">Coverage depends on the selected scanner, cloud permissions, and supported resource types. Azure validation is limited to explicitly supported ARM resources; findings outside that scope remain for human review. Veracis supports assessment—it does not make cloud changes.</p>
   </main>
   <footer class="product-footer"><p>Veracis · A Quillmatick product by Amrender Singh</p><a href="/portfolio/">All products</a></footer>
 </body>

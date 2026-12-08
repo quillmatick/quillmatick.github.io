@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self'; script-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'" />
   <title>Vigil | Quillmatick — Real-Time VS Code Security Linter</title>
-  <meta name="description" content="Vigil is an offline-first Visual Studio Code extension for real-time security findings and optional AI-assisted fixes." />
+  <meta name="description" content="Vigil is an offline-first VS Code security extension with live code feedback, rule explanations, and optional AI-assisted fixes." />
   <link rel="canonical" href="https://quillmatick.github.io/portfolio/vigil/" />
   <link rel="icon" type="image/png" href="/assets/img/favicon.png" />
   <link rel="stylesheet" href="/tech/style.css" />
@@ -21,12 +21,26 @@
     <section class="product-hero" aria-labelledby="product-title">
       <p class="product-eyebrow">Developer security · Visual Studio Code</p>
       <h1 id="product-title">Vigil</h1>
-      <p class="product-tagline">Real-time code security feedback in your editor, with an offline-first approach.</p>
+      <p class="product-tagline">Security feedback where you write code: local analysis, understandable findings, and optional assisted fixes.</p>
       <div class="product-actions"><a href="/portfolio/">All products</a></div>
     </section>
     <div class="product-content">
-      <section><p class="product-section-label">Overview</p><h2>Catch risky patterns while you work.</h2><p>Vigil is a Visual Studio Code extension that analyzes code as it is edited and surfaces security findings in the developer workflow. Its Tree-sitter-based engine is designed to keep scans responsive and work locally.</p><p>Optional AI-assisted explanations and fixes can be configured separately; the core detection rules do not require an AI key.</p></section>
-      <section class="product-highlights"><h2>Product highlights</h2><ul><li>Offline-first, real-time code analysis</li><li>OWASP web, API, mobile, and LLM rule coverage</li><li>Editor warnings and quick-fix workflows</li><li>Optional AI-assisted explanations and remediation</li></ul></section>
+      <section><p class="product-section-label">Overview</p><h2>Get security feedback without leaving the editor.</h2><p>Vigil is a Visual Studio Code extension that reviews JavaScript and TypeScript source files and package manifests as you work. Its local analysis surfaces findings in the editor, with severity, explanations, and references that help developers understand what to review.</p><p>Run checks while typing, when saving, or on demand as part of a build workflow. The core rule-based analysis works locally; optional AI assistance can explain a finding or suggest a patch.</p></section>
+      <section class="product-highlights"><h2>At a glance</h2><ul><li>Local analysis for JavaScript and TypeScript projects</li><li>OWASP-informed web, API, mobile, and LLM rule categories</li><li>Configurable on-type, on-save, or on-demand checks</li><li>Inline findings with severity and remediation guidance</li><li>Quick fixes, including optional AI suggestions</li><li>Build-time scan workflow</li></ul></section>
+    </div>
+    <section class="product-feature-section" aria-labelledby="vigil-features-title">
+      <p class="product-section-label">In-editor workflow</p>
+      <h2 id="vigil-features-title">Move from a finding to a reviewed fix.</h2>
+      <div class="product-feature-grid">
+        <article class="product-feature-card"><h3>Fit analysis to your workflow</h3><p>Choose whether Vigil checks changes as you type, when a file is saved, or during an on-demand build scan. Local analysis is designed to keep feedback close to the code being edited.</p></article>
+        <article class="product-feature-card"><h3>Understand each result</h3><p>Editor diagnostics show severity and explanatory context, with references to relevant security guidance. Developers can review a finding in place instead of switching tools to understand why it matters.</p></article>
+        <article class="product-feature-card"><h3>Decide what to change</h3><p>Use a quick fix to open remediation guidance or request an optional AI-generated suggestion. Findings can be suppressed with a reason where the project workflow calls for an exception.</p></article>
+      </div>
+      <p class="product-notice">AI assistance is optional and separate from local rule checks. If enabled, code context may be sent to the configured AI provider. Review provider and workspace settings before using AI features with private code, and inspect any suggested patch before applying it.</p>
+    </section>
+    <div class="product-detail-grid">
+      <section class="product-detail-card"><p class="product-section-label">Rule coverage</p><h2>Security guidance for modern code</h2><p>Vigil organizes its rules around common application, API, mobile, and LLM security guidance. Rule coverage depends on the installed version and the file types it can analyze.</p></section>
+      <section class="product-detail-card"><p class="product-section-label">AI control</p><h2>Local first; AI by choice</h2><p>The core security rules do not require an AI key. AI explanations and proposed changes are opt-in enhancements, not automatic changes to your source files.</p></section>
     </div>
   </main>
   <footer class="product-footer"><p>Vigil · A Quillmatick product by Amrender Singh</p><a href="/portfolio/">All products</a></footer>

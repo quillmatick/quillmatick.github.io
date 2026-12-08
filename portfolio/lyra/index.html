@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self'; script-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'" />
   <title>Lyra | Quillmatick — AI Security &amp; SAST Control Plane</title>
-  <meta name="description" content="Lyra is an AI security and SAST control plane for software, CI/CD, LLMs, and agentic systems." />
+  <meta name="description" content="Lyra combines local static code analysis, dependency review, AI security checks, and CI reporting in a developer-focused security workspace." />
   <link rel="canonical" href="https://quillmatick.github.io/portfolio/lyra/" />
   <link rel="icon" type="image/png" href="/assets/img/favicon.png" />
   <link rel="stylesheet" href="/tech/style.css" />
@@ -21,12 +21,26 @@
     <section class="product-hero" aria-labelledby="product-title">
       <p class="product-eyebrow">AI security · Static analysis</p>
       <h1 id="product-title">Lyra</h1>
-      <p class="product-tagline">A security fabric for modern codebases, CI/CD pipelines, LLMs, and agentic applications.</p>
+      <p class="product-tagline">A developer-focused security workspace for code, dependencies, delivery pipelines, and AI-enabled applications.</p>
       <div class="product-actions"><a href="/portfolio/">All products</a></div>
     </section>
     <div class="product-content">
-      <section><p class="product-section-label">Overview</p><h2>Security checks from local development to CI.</h2><p>Lyra combines static application security testing with controls for emerging LLM and agentic-system risks. Local scanning can run without a network connection; optional AI-assisted analysis can add explanations and remediation guidance.</p><p>Findings can be used in developer workflows and exported in SARIF format for compatible code-scanning systems.</p></section>
-      <section class="product-highlights"><h2>Product highlights</h2><ul><li>Classic application vulnerability rules</li><li>LLM and agentic security checks</li><li>Local scanning and CI/CD gating</li><li>SARIF 2.1.0 output and optional AI reasoning</li></ul></section>
+      <section><p class="product-section-label">Overview</p><h2>Find and manage security issues in the development workflow.</h2><p>Lyra is a static application security and AI security control plane for developer workstations and CI pipelines. It combines source-code analysis with dependency and supply-chain review, plus checks for risks introduced by LLM and agent-based features.</p><p>Developers can run local scans, review findings and their supporting context, track changes against a baseline, and use configured CI gates to focus on newly introduced issues. Core local scanning is available without an AI provider; optional AI-assisted analysis can provide extra explanation.</p></section>
+      <section class="product-highlights"><h2>At a glance</h2><ul><li>Local static analysis for Python, JavaScript, and TypeScript projects</li><li>Dependency and software supply-chain signals</li><li>AI application and agent security review categories</li><li>Finding explorer, history, and baselines</li><li>CI severity gates and SARIF 2.1.0 reports</li><li>Structured JSON and standalone offline HTML reports</li></ul></section>
+    </div>
+    <section class="product-feature-section" aria-labelledby="lyra-features-title">
+      <p class="product-section-label">Developer workflow</p>
+      <h2 id="lyra-features-title">One view for code findings and delivery decisions.</h2>
+      <div class="product-feature-grid">
+        <article class="product-feature-card"><h3>Scan and triage</h3><p>Run a local scan, review findings by severity, and open the detail view for context and suggested next steps. Rule packs help teams understand which categories are enabled for a project.</p></article>
+        <article class="product-feature-card"><h3>Track change over time</h3><p>Baselines and scan history help distinguish newly introduced findings from previously known or resolved items. Teams can set CI gates so a build decision reflects the agreed threshold.</p></article>
+        <article class="product-feature-card"><h3>Share standard outputs</h3><p>Export machine-readable SARIF for compatible code-scanning platforms, structured JSON, or standalone offline HTML. Markdown summaries can be used in pull-request discussions.</p></article>
+      </div>
+      <p class="product-notice">AI-assisted review is optional. When enabled, selected code context may be processed by the AI provider configured for the scan; review provider terms and project data policies before using it with proprietary code.</p>
+    </section>
+    <div class="product-detail-grid">
+      <section class="product-detail-card"><p class="product-section-label">Coverage</p><h2>Application and AI security together</h2><p>Lyra brings conventional code and dependency checks together with risk categories for LLM-backed and agentic applications, so teams can review software and AI-related concerns in one workflow.</p></section>
+      <section class="product-detail-card"><p class="product-section-label">Decision support</p><h2>Human review stays central</h2><p>Findings and AI explanations are starting points for investigation, not proof that a system is vulnerable or safe. Validate results against project context before changing code or blocking a release.</p></section>
     </div>
   </main>
   <footer class="product-footer"><p>Lyra · A Quillmatick product by Amrender Singh</p><a href="/portfolio/">All products</a></footer>

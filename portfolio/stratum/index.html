@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self'; script-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'" />
   <title>Stratum | Quillmatick — AI-Assisted Threat Modeling</title>
-  <meta name="description" content="Stratum turns data-flow diagrams into reviewable AI-assisted threat models using selectable security methodologies." />
+  <meta name="description" content="Stratum turns system diagrams into structured threat assessments with selectable methods, review controls, and exportable reports." />
   <link rel="canonical" href="https://quillmatick.github.io/portfolio/stratum/" />
   <link rel="icon" type="image/png" href="/assets/img/favicon.png" />
   <link rel="stylesheet" href="/tech/style.css" />
@@ -21,12 +21,26 @@
     <section class="product-hero" aria-labelledby="product-title">
       <p class="product-eyebrow">Application security · Threat modeling</p>
       <h1 id="product-title">Stratum</h1>
-      <p class="product-tagline">Turn system diagrams into structured, reviewable threat models and risk reports.</p>
+      <p class="product-tagline">Turn system diagrams into structured threat assessments that teams can review, prioritize, and share.</p>
       <div class="product-actions"><a href="/portfolio/">All products</a></div>
     </section>
     <div class="product-content">
-      <section><p class="product-section-label">Overview</p><h2>Threat modeling for real system designs.</h2><p>Stratum accepts data-flow diagrams in formats such as draw.io, Mermaid, PlantUML, and JSON, then helps teams analyze the design using selectable threat-modeling methods.</p><p>Its workflow combines configurable AI analysis with false-positive review and produces reports for technical and executive audiences.</p></section>
-      <section class="product-highlights"><h2>Product highlights</h2><ul><li>STRIDE, PASTA, LINDDUN, VAST, OCTAVE, Trike, and OWASP guidance</li><li>Multiple diagram input formats</li><li>Optional DREAD risk scoring</li><li>CSV, Excel, and DOCX reports</li></ul></section>
+      <section><p class="product-section-label">Overview</p><h2>Connect architecture diagrams to a structured risk review.</h2><p>Stratum helps security and engineering teams examine system designs before implementation. Provide a data-flow diagram in draw.io, Mermaid, PlantUML, or JSON, select one or more threat-modeling approaches, and generate a reviewable assessment organized around the system’s components and interactions.</p><p>Its analysis combines model-assisted suggestions with context checks and a review stage intended to reduce duplicate or unsupported findings. Teams can process one design or use batch workflows for a collection of diagrams.</p></section>
+      <section class="product-highlights"><h2>At a glance</h2><ul><li>STRIDE, PASTA, LINDDUN, VAST, OCTAVE, Trike, OWASP, and NIST guidance</li><li>draw.io, Mermaid, PlantUML, and JSON graph inputs</li><li>Optional DREAD ratings to help prioritize review</li><li>HTML, PDF, and CSV finding catalogs</li><li>Executive-summary DOCX reports</li><li>Single-diagram and batch workflows</li></ul></section>
+    </div>
+    <section class="product-feature-section" aria-labelledby="stratum-features-title">
+      <p class="product-section-label">Assessment workflow</p>
+      <h2 id="stratum-features-title">A repeatable path from design to findings.</h2>
+      <div class="product-feature-grid">
+        <article class="product-feature-card"><h3>Start with the system model</h3><p>Import a diagram in a supported format and validate that its elements can be interpreted. The diagram gives the assessment context about components, data movement, and trust boundaries.</p></article>
+        <article class="product-feature-card"><h3>Choose the review lens</h3><p>Select threat-modeling approaches that fit the project. Stratum can organize suggestions across methods and add optional DREAD ratings as a prioritization aid, not as a probability of an attack.</p></article>
+        <article class="product-feature-card"><h3>Review and communicate</h3><p>Inspect findings with context, consolidate overlapping items, and share the assessment through technical catalogs or an executive summary. Batch processing helps teams apply a consistent workflow to multiple diagrams.</p></article>
+      </div>
+      <p class="product-notice">Stratum provides AI-assisted analysis, not a guarantee that every risk has been found or correctly classified. Review findings against the actual system design and existing controls before making security decisions.</p>
+    </section>
+    <div class="product-detail-grid">
+      <section class="product-detail-card"><p class="product-section-label">For teams</p><h2>Useful before and during delivery</h2><p>Architects, product security teams, and developers can use the same diagram-based review to discuss risks early, capture assumptions, and prepare a concise handoff for design or implementation work.</p></section>
+      <section class="product-detail-card"><p class="product-section-label">Outputs</p><h2>Reports for different audiences</h2><p>Export HTML, PDF, or CSV finding catalogs for detailed review, plus a concise DOCX summary for stakeholders. Optional risk ratings help order work; analysts retain responsibility for final prioritization.</p></section>
     </div>
   </main>
   <footer class="product-footer"><p>Stratum · A Quillmatick product by Amrender Singh</p><a href="/portfolio/">All products</a></footer>
