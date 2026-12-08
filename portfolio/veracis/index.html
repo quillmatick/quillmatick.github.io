@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self'; script-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'" />
   <title>Veracis | Quillmatick — Evidence-Backed Cloud Security</title>
-  <meta name="description" content="Veracis turns cloud scanner findings into evidence-backed, auditable security assessments using read-only validation." />
+  <meta name="description" content="Veracis combines evidence-backed cloud assessments with an interactive IAM posture graph, review prioritization, and auditable reporting." />
   <link rel="canonical" href="https://quillmatick.github.io/portfolio/veracis/" />
   <link rel="icon" type="image/png" href="/assets/img/favicon.png" />
   <link rel="stylesheet" href="/tech/style.css" />
@@ -19,14 +19,62 @@
   </div></nav></header>
   <main id="main-content" class="product-main">
     <section class="product-hero" aria-labelledby="product-title">
-      <p class="product-eyebrow">Cloud security · Evidence-led assessment</p>
+      <p class="product-eyebrow">Cloud security · Evidence-led assessment · IAM posture review</p>
       <h1 id="product-title">Veracis</h1>
-      <p class="product-tagline">Move beyond scanner alerts with cloud findings checked against read-only configuration evidence.</p>
+      <p class="product-tagline">Turn cloud scanner findings into evidence-backed assessments, then explore identity relationships and review priorities in an interactive IAM Graph.</p>
       <div class="product-actions"><a href="/portfolio/">All products</a></div>
     </section>
     <div class="product-content">
-      <section><p class="product-section-label">Overview</p><h2>Findings with their evidence attached.</h2><p>Veracis (EIS-CloudShield) combines Prowler and ScoutSuite results with AI-assisted triage and allowlisted, read-only cloud checks. Assessments classify findings as confirmed, refuted, or needing human review, and retain the evidence used for the verdict.</p><p>AWS and supported Azure resource types are covered. Azure findings outside the explicitly supported validation scope remain in human review rather than being presented as verified.</p></section>
-      <section class="product-highlights"><h2>Product highlights</h2><ul><li>Evidence-backed cloud security assessments</li><li>Read-only checks for supported AWS and Azure resources</li><li>Auditable findings and verdicts</li><li>OpenRouter, Azure OpenAI, and NVIDIA provider options</li></ul></section>
+      <section>
+        <p class="product-section-label">Overview</p>
+        <h2>Move from alerts to reviewable evidence.</h2>
+        <p>Veracis (EIS-CloudShield) brings Prowler, ScoutSuite, and supported imported findings into a full-cycle assessment. AI-assisted triage proposes checks, while allowlisted read-only validation gathers cloud evidence. Each finding is classified as confirmed, refuted, or needing human review, with the evidence retained for an analyst to inspect.</p>
+        <p>It supports AWS and selected Azure resource types. If the evidence is incomplete or a resource is outside the supported validation scope, Veracis keeps the finding in human review instead of presenting it as verified.</p>
+      </section>
+      <aside class="product-highlights">
+        <h2>Built for evidence-led review</h2>
+        <ul>
+          <li>Full-cycle scan, triage, validation, and reporting</li>
+          <li>Interactive IAM Graph for identity relationships</li>
+          <li>Review queue with severity and priority context</li>
+          <li>HTML, CSV, and JSON assessment reports</li>
+          <li>Azure OpenAI, OpenRouter, and NVIDIA provider choices</li>
+        </ul>
+      </aside>
+    </div>
+
+    <section class="product-feature-section" aria-labelledby="iam-graph-title">
+      <p class="product-section-label">New capabilities</p>
+      <h2 id="iam-graph-title">Explore IAM posture, not just individual alerts.</h2>
+      <p class="product-section-intro">The on-demand IAM Graph brings identity and policy evidence into an interactive view for focused cloud access review.</p>
+      <div class="product-feature-grid">
+        <article class="product-feature-card">
+          <h3>Map direct relationships</h3>
+          <p>Inspect users, roles, groups, trust relationships, identity policies, and permissions boundaries in a visual graph. Filters, search, and directional links help analysts focus on the relevant evidence.</p>
+        </article>
+        <article class="product-feature-card">
+          <h3>Prioritize what needs review</h3>
+          <p>Review queues, risk hotspots, and policy-scope signals help organize the next investigation. Priority scores guide review; they are not claims of exploitability or compromise.</p>
+        </article>
+        <article class="product-feature-card">
+          <h3>Keep collection transparent</h3>
+          <p>Collection coverage and source status are shown separately. Selected organization policies, Access Advisor signals, and supported resource policies add context while unavailable evidence remains visible as incomplete.</p>
+        </article>
+      </div>
+      <p class="product-notice">IAM Graph collection is on-demand and read-only. It shows collected direct relationships, not definitive effective permissions; missing policies, conditions, or runtime context can leave authorization unresolved. It does not generate multi-hop attack paths or make policy changes.</p>
+    </section>
+
+    <div class="product-detail-grid">
+      <section class="product-detail-card">
+        <p class="product-section-label">Assessment workflow</p>
+        <h2>Follow work from scan to follow-up.</h2>
+        <p>Launch or import supported assessments, track progress, resume eligible interrupted work, and review findings in a prioritized queue. Assessment history and snapshots make it easier to compare review cycles and revisit archived reports.</p>
+      </section>
+      <section class="product-detail-card">
+        <p class="product-section-label">Reports and safeguards</p>
+        <h2>Make the reasoning inspectable.</h2>
+        <p>Reports preserve observations, recommendations, validation commands, and returned evidence. Sensitive identifiers and secret-bearing fields are redacted by default. Read-only allowlists constrain validation, and uncertain results stay visible for human review.</p>
+      </section>
     </div>
   </main>
   <footer class="product-footer"><p>Veracis · A Quillmatick product by Amrender Singh</p><a href="/portfolio/">All products</a></footer>
