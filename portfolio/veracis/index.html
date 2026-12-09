@@ -28,17 +28,18 @@
       <section>
           <p class="product-section-label">Overview</p>
           <h2>Move from alerts to reviewable evidence.</h2>
-          <p>Veracis brings Prowler, ScoutSuite, and supported imported findings into a full-cycle cloud assessment. AI-assisted triage proposes checks, while allowlisted read-only validation gathers configuration evidence. Each finding is classified as confirmed, refuted, or needing human review, with supporting evidence retained for an analyst to inspect.</p>
+          <p>Veracis brings Prowler, ScoutSuite, and supported imported findings into a full-cycle cloud assessment. AI-assisted triage proposes validation checks, while a service-aware allowlist grounds the proposal and a read-only executor gathers configuration evidence. Each finding is classified as true positive, false positive, or needing human review, with the command and returned evidence retained for an analyst to inspect.</p>
         <p>It supports AWS and selected Azure resource types. If the evidence is incomplete or a resource is outside the supported validation scope, Veracis keeps the finding in human review instead of presenting it as verified.</p>
       </section>
       <aside class="product-highlights">
         <h2>Built for evidence-led review</h2>
         <ul>
-          <li>Full-cycle scan, triage, validation, and reporting</li>
+          <li>Prowler/ScoutSuite scans, import, normalize, and triage</li>
           <li>Interactive IAM Graph for identity relationships</li>
           <li>Review queue with severity and priority context</li>
-          <li>HTML, CSV, and JSON assessment reports</li>
-          <li>Configurable AI providers for triage support</li>
+          <li>JSON source report, HTML, CSV, PDF where available, and revalidation history</li>
+          <li>Azure OpenAI, OpenRouter, or NVIDIA provider fallback configuration</li>
+          <li>Role-based dashboard, scan history, checkpoint resume, and evidence review</li>
         </ul>
       </aside>
     </div>
@@ -50,15 +51,15 @@
       <div class="product-feature-grid">
         <article class="product-feature-card">
           <h3>Bring findings into one review</h3>
-          <p>Start from supported scanner results or imported findings, then track assessment progress, history, and review status in one place.</p>
+          <p>Run Prowler or ScoutSuite, import existing normalized findings, or load a sample. Service and region scope are visible, live scanner progress streams where output is available, and quiet or failed batches are distinguished instead of presenting fake completion percentages.</p>
         </article>
         <article class="product-feature-card">
           <h3>Validate within defined limits</h3>
-          <p>AI-assisted triage suggests checks. Read-only validation uses supported allowlisted cloud queries and retains the returned evidence so reviewers can understand how a result was reached.</p>
+          <p>AI-assisted triage proposes only grounded read-only actions for each finding. AWS or Azure validation executes supported queries, records exact re-runnable commands and responses, and applies deterministic overrides or confidence rules to keep uncertain outcomes conservative.</p>
         </article>
         <article class="product-feature-card">
           <h3>Keep uncertain cases visible</h3>
-          <p>Findings that lack sufficient evidence remain in human review instead of being presented as confirmed. Review queues and priority context help analysts decide what to investigate next.</p>
+          <p>Findings that lack sufficient evidence remain in human review instead of being presented as confirmed. Review queues, severity, service, region, and evidence context help analysts decide what to investigate next. Revalidation compares later scans and preserves “still detected,” “not detected,” “new,” or inconclusive identity status.</p>
         </article>
       </div>
     </section>
@@ -78,7 +79,7 @@
         </article>
         <article class="product-feature-card">
           <h3>Keep collection transparent</h3>
-          <p>Collection coverage and source status are shown separately. Selected organization policies, Access Advisor signals, and supported resource policies add context while unavailable evidence remains visible as incomplete.</p>
+          <p>Collection coverage and source status are shown separately. Supported organization policies, Access Advisor signals, identity policies, trust relationships, permissions boundaries, group membership, and resource policies add context while unavailable evidence remains visible as incomplete.</p>
         </article>
       </div>
       <p class="product-notice">IAM Graph collection is on-demand and read-only. It shows collected direct relationships, not definitive effective permissions; missing policies, conditions, or runtime context can leave authorization unresolved. It does not generate multi-hop attack paths or make policy changes.</p>
@@ -88,12 +89,22 @@
       <section class="product-detail-card">
         <p class="product-section-label">Assessment workflow</p>
         <h2>Follow work from scan to follow-up.</h2>
-        <p>Launch or import supported assessments, track progress, resume eligible interrupted work, and review findings in a prioritized queue. Assessment history and snapshots make it easier to compare review cycles and revisit archived reports.</p>
+        <p>Launch or import assessments, stream progress, pause or resume eligible checkpointed work, and review findings in a prioritized queue. Assessment history preserves redacted triage snapshots, supports archive/reset workflows, and lets analysts revisit completed or interrupted scans without regenerating evidence from unsupported scanner output.</p>
       </section>
       <section class="product-detail-card">
         <p class="product-section-label">Reports and safeguards</p>
         <h2>Make the reasoning inspectable.</h2>
-        <p>Reports preserve observations, recommendations, validation context, and supporting evidence. Sensitive identifiers and secret-bearing fields are redacted by default. Read-only allowlists constrain validation, and uncertain results stay visible for human review.</p>
+        <p>Reports preserve observations, recommendations, validation context, and supporting evidence. JSON is the source-of-trust report, HTML presents the evidence trail, CSV supports review/export, and PDF can be enabled where rendering dependencies are available. Sensitive identifiers and secret-bearing fields are redacted by default. Read-only allowlists constrain validation, and uncertain results stay visible for human review.</p>
+      </section>
+      <section class="product-detail-card">
+        <p class="product-section-label">Dashboard access</p>
+        <h2>Separate operator responsibilities</h2>
+        <p>Administrator, assessment-manager, scan-operator, and viewer roles separate account management, scan control, finding review, and read-only monitoring. Session controls, CSRF protection, secure-cookie options, setup tokens, and scoped MCP access support controlled deployments.</p>
+      </section>
+      <section class="product-detail-card">
+        <p class="product-section-label">Read-only assistant access</p>
+        <h2>Inspect, but do not administer</h2>
+        <p>An optional isolated MCP interface lets approved clients inspect findings, history, review data, reports, sanitized configuration, and owner-scoped IAM Graph snapshots. It cannot start scans, run triage, mutate findings, generate reports, or access cloud credentials.</p>
       </section>
     </div>
     <p class="product-notice">Coverage depends on the selected scanner, cloud permissions, and supported resource types. Azure validation is limited to explicitly supported ARM resources; findings outside that scope remain for human review. Veracis supports assessment—it does not make cloud changes.</p>
