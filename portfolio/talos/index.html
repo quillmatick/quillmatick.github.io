@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; form-action 'self'; script-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self'" />
   <title>Talos | Quillmatick — Android &amp; iOS Security Auditing</title>
-  <meta name="description" content="Talos is an Android and iOS mobile app security assessment suite with evidence-focused reviews, dashboards, and reports." />
+  <meta name="description" content="Talos supports authorized Android and iOS security reviews with package and test-environment analysis, evidence-rich findings, comparisons, and reports." />
   <link rel="canonical" href="https://quillmatick.github.io/portfolio/talos/" />
   <link rel="icon" type="image/png" href="/assets/img/favicon.png" />
   <link rel="stylesheet" href="/tech/style.css" />
@@ -21,26 +21,26 @@
     <section class="product-hero" aria-labelledby="product-title">
       <p class="product-eyebrow">Mobile security · Android &amp; iOS</p>
       <h1 id="product-title">Talos</h1>
-      <p class="product-tagline">A cross-platform mobile assessment suite for reviewing app security posture and producing evidence-rich reports.</p>
+      <p class="product-tagline">A mobile security assessment suite for authorized Android and iOS reviews, with structured evidence, run comparisons, and shareable reports.</p>
       <div class="product-actions"><a href="/portfolio/">All products</a></div>
     </section>
     <div class="product-content">
-      <section><p class="product-section-label">Overview</p><h2>Review mobile app risk across Android and iOS.</h2><p>Talos is a mobile security assessment suite for authorized reviews of Android and iOS applications. It brings app-package analysis and test-environment checks together to help reviewers examine configuration, local data handling, sensitive information exposure, and resilience indicators.</p><p>Results can be explored in a self-hosted web dashboard or through command-line workflows. Teams can inspect evidence, compare assessment results, and export reports for technical review and follow-up.</p></section>
-      <section class="product-highlights"><h2>At a glance</h2><ul><li>Android and iOS assessment workflows</li><li>Static package review and dynamic test-environment checks</li><li>Coverage for app configuration, storage, and sensitive-data handling</li><li>Evidence-centered findings and review notes</li><li>Assessment comparison and history</li><li>Dashboard, command-line workflow, and report exports</li></ul></section>
+      <section><p class="product-section-label">Overview</p><h2>Understand mobile app risk with evidence from the right test context.</h2><p>Talos is a mobile security assessment suite for authorized reviews of Android and iOS applications. It combines app-package inspection with checks that use a supported device, simulator, or test environment to examine app configuration, local data handling, sensitive-information exposure, and selected resilience signals.</p><p>Reviewers can inspect findings and supporting evidence in a web dashboard or use command-line workflows for repeatable assessments. Scan history and comparison views help teams review changes between runs; reports can be exported for technical investigation and follow-up.</p></section>
+      <section class="product-highlights"><h2>At a glance</h2><ul><li>Separate Android and iOS assessment workflows</li><li>Package-level review plus supported test-environment checks</li><li>Coverage for app configuration, storage, credentials, and personal-data exposure</li><li>Selected resilience observations with evidence and coverage context</li><li>Assessment history, comparison, and finding review</li><li>Web dashboard, command-line workflow, and optional assistant integration</li></ul></section>
     </div>
     <section class="product-feature-section" aria-labelledby="talos-features-title">
       <p class="product-section-label">Assessment workflow</p>
-      <h2 id="talos-features-title">Make mobile reviews easier to inspect and repeat.</h2>
+      <h2 id="talos-features-title">Move from assessment evidence to clear follow-up.</h2>
       <div class="product-feature-grid">
-        <article class="product-feature-card"><h3>Assess both platforms</h3><p>Use a unified workflow for Android and iOS packages. Review static app properties alongside checks performed in a controlled test environment, based on the scope selected for an assessment.</p></article>
-        <article class="product-feature-card"><h3>Keep evidence with findings</h3><p>Structured findings and supporting records help reviewers understand what was observed and distinguish confirmed evidence from items that need further validation.</p></article>
-        <article class="product-feature-card"><h3>Compare and report</h3><p>Use assessment history and comparison views to review changes between test runs. Export reports in formats suited to technical teams and compatible security workflows.</p></article>
+        <article class="product-feature-card"><h3>Review packages and test behavior</h3><p>Combine static app-package observations with checks performed in an authorized test setup. Review configuration, data-handling, and security-posture signals without treating a package-only result as a complete assessment.</p></article>
+        <article class="product-feature-card"><h3>Keep sensitive-data findings understandable</h3><p>Evidence-focused results help reviewers inspect potential credential or personal-data exposure, app storage concerns, and selected resilience indicators. Report output is designed to support analysis and remediation, not replace validation.</p></article>
+        <article class="product-feature-card"><h3>Compare runs and share results</h3><p>Use assessment history and comparisons to track changes, review possible sensitive-data remnants in appropriate test runs, and export HTML, Markdown, JSON, CSV, or SARIF reports for follow-up.</p></article>
       </div>
-      <p class="product-notice">Talos is intended for authorized mobile security assessments. A tool finding is a lead for review, not proof of exploitability or a substitute for validating an issue in its application and test context.</p>
+      <p class="product-notice">Talos is intended for authorized mobile security assessments. Coverage differs by platform and test setup: some resilience checks are only indicative, limited to a simulator, or not yet assessed in every environment. Treat findings as leads to validate, not proof that an issue is exploitable or that an app is secure.</p>
     </section>
     <div class="product-detail-grid">
-      <section class="product-detail-card"><p class="product-section-label">For practitioners</p><h2>One place for assessment work</h2><p>Security teams can use the dashboard to track an assessment, inspect findings, view reports, and compare prior runs, while command-line workflows support repeatable local or containerized review.</p></section>
-      <section class="product-detail-card"><p class="product-section-label">Report formats</p><h2>Share structured results</h2><p>Assessment results can be exported as human-readable reports and structured data for documentation, review, and follow-up. Exact coverage depends on the selected platform and assessment scope.</p></section>
+      <section class="product-detail-card"><p class="product-section-label">Assessment workspace</p><h2>Work from dashboard, CLI, or compatible assistants</h2><p>The dashboard supports assessment tracking, report review, and comparison; command-line workflows support repeatable local or containerized use. An optional Model Context Protocol interface makes selected scan and report information available to compatible assistant clients.</p></section>
+      <section class="product-detail-card"><p class="product-section-label">Report formats</p><h2>Share evidence with security workflows</h2><p>Export HTML, Markdown, JSON, CSV, or SARIF to support technical review, documentation, and compatible code-scanning workflows. Available checks and evidence depend on the target platform, test setup, and selected assessment scope.</p></section>
     </div>
   </main>
   <footer class="product-footer"><p>Talos · A Quillmatick product by Amrender Singh</p><a href="/portfolio/">All products</a></footer>
